@@ -46,7 +46,7 @@ Section Helpers.
     iIntros (Hgx) "(#Hgr & Hx & key)".
     wp_lam; wp_bind (! _)%E. unfold graph_ctx.
     iMod (cinv_acc with "Hgr key") as "(>Hinv & key & Hcl)"; first done.
-    unfold graph_inv at 2.
+    iUnfold graph_inv in "Hinv".
     iDestruct "Hinv" as (G) "(Hi1 & Hi2 & Hi3 & Hi4)".
     iDestruct (graph_open with "[Hi1 Hi3]") as
         "(Hi1 & Hi3 & Hil)"; eauto; [by iFrame|].
@@ -63,7 +63,7 @@ Section Helpers.
     wp_bind (CmpXchg _ _ _).
     iMod (cinv_acc _ graphN with "Hgr key")
       as "(>Hinv & key & Hclose)"; first done.
-    unfold graph_inv at 2.
+    iUnfold graph_inv in "Hinv".
     iDestruct "Hinv" as (G') "(Hi1 & Hi2 & Hi3 & Hi4)".
     iDestruct (graph_open with "[Hi1 Hi3]") as
         "(Hi1 & Hi3 & Hil)"; eauto; [by iFrame|].
@@ -128,7 +128,7 @@ Section Helpers.
     unfold graph_ctx.
     iMod (cinv_acc _ graphN with "Hgr key")
       as "(>Hinv & key & Hclose)"; first done.
-    unfold graph_inv at 2.
+    iUnfold graph_inv in "Hinv".
     iDestruct "Hinv" as (G) "(Hi1 & Hi2 & Hi3 & Hi4)".
     iDestruct (graph_open with "[Hi1 Hi3]") as
         "(Hi1 & Hi3 & Hil)"; eauto; [by iFrame|].
@@ -165,7 +165,7 @@ Section Helpers.
     unfold graph_ctx. wp_pures.
     iMod (cinv_acc _ graphN with "Hgr key")
       as "(>Hinv & key & Hclose)"; first done.
-    unfold graph_inv at 2.
+    iUnfold graph_inv in "Hinv".
     iDestruct "Hinv" as (G) "(Hi1 & Hi2 & Hi3 & Hi4)".
     iDestruct (graph_open with "[Hi1 Hi3]") as
         "(Hi1 & Hi3 & Hil)"; eauto; [by iFrame|].
