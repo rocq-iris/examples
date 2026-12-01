@@ -10,7 +10,7 @@ Notation "Γ ⊨ e : τ" := (log_typed Γ e τ) (at level 74, e, τ at next leve
 
 Section typed_interp.
   Context `{heapIG Σ}.
-  Notation D := (persistent_predO val (iPropI Σ)).
+  Abbreviation D := (persistent_predO val (iPropI Σ)).
 
   Lemma interp_expr_bind K e Δ τ τ' :
     ⟦ τ ⟧ₑ Δ e -∗ (∀ v, ⟦ τ ⟧ Δ v -∗ ⟦ τ' ⟧ₑ Δ (fill K (of_val v))) -∗ ⟦ τ' ⟧ₑ Δ (fill K e).

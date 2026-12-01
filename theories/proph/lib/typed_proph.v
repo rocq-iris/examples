@@ -31,7 +31,7 @@ Definition process_prophecy1 {A} {hA : Inhabited A} (f : val → option A) (vs :
 Section TypedProph.
 Context `{!heapGS Σ}.
 
-Notation iProp := (iProp Σ).
+Abbreviation iProp := (iProp Σ).
 
 Record TypedProph := mkTypedProph
   { typed_proph_type             : Type

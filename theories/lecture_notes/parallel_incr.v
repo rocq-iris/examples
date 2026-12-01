@@ -29,7 +29,7 @@ Definition incr (ℓ : loc) : expr := #ℓ <- !#ℓ + #1.
 Section proof.
   Context `{!heapGS Σ}.
   Context `{!spawnG Σ}.
-  Notation iProp := (iProp Σ).
+  Abbreviation iProp := (iProp Σ).
   Context (N : namespace).
   (* We have to add the resource algebra classes to the context *)
   Context `{!SFG Σ}.

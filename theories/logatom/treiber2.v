@@ -70,7 +70,7 @@ Proof. solve_inG. Qed.
 Section treiber_stack.
 Context `{!heapGS Σ, !stackG Σ}.
 Context (N : namespace).
-Notation iProp := (iProp Σ).
+Abbreviation iProp := (iProp Σ).
 
 
 (** * Representation relations and invariant used in the specification ******)

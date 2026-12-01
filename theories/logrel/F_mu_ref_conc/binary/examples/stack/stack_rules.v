@@ -3,7 +3,7 @@ From iris_examples.logrel.F_mu_ref_conc.binary Require Import logrel.
 
 Section Rules.
   Context `{heapIG Σ}.
-  Notation D := (persistent_predO (val * val) (iPropI Σ)).
+  Abbreviation D := (persistent_predO (val * val) (iPropI Σ)).
 
   Program Definition StackLink_pre (Q : D) : D -n> D := λne P,
     PersPred (λ v, ∃ l w, ⌜v.1 = LocV l⌝ ∗ l ↦ᵢ□ w ∗

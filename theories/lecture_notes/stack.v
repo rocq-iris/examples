@@ -35,7 +35,7 @@ End stack_code.
 Section stack_model.
 
   Context `{!heapGS Σ}.
-  Notation iProp := (iProp Σ).
+  Abbreviation iProp := (iProp Σ).
   Implicit Types ℓ : loc.
   (* Here is the basic is_stack representation predicate.
      A stack is a pointer to the head of a linked list.
@@ -132,7 +132,7 @@ End stack_spec.
 
 Section stack_model_ownership.
   Context `{!heapGS Σ}.
-  Notation iProp := (iProp Σ).
+  Abbreviation iProp := (iProp Σ).
   Implicit Types ℓ : loc.
   (* Here is the basic is_stack representation predicate.
      A stack is a pointer to the head of a linked list.

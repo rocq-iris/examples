@@ -85,7 +85,7 @@ Section stack.
   (** * Proof *)
   Context `{!heapGS Σ, !stackG Σ, !atomic_heapGS Σ}
     (N : namespace).
-  Notation iProp := (iProp Σ).
+  Abbreviation iProp := (iProp Σ).
 
   Let offerN := N .@ "offer".
   Let stackN := N .@ "stack".

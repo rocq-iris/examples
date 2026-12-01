@@ -33,7 +33,7 @@ Definition remove : val :=
 
 Section spec.
   Context `{!heapGS Σ, lockG Σ}.
-  Local Notation iProp := (iProp Σ).
+  Local Abbreviation iProp := (iProp Σ).
 
   Fixpoint isBag (Ψ : val → iProp) (v : val) : iProp :=
     match v with

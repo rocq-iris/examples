@@ -226,7 +226,7 @@ Section monotone_counter.
   (* We can now verify the programs. *)
   (* We start off as in the previous example, with some boilerplate code. *)
   Context `{!heapGS Σ, !mcounterG Σ} (N : namespace).
-  Notation iProp := (iProp Σ).
+  Abbreviation iProp := (iProp Σ).
 
   (* The counter invariant as defined in the notes. The only difference is that
      we are using the namespace N for the invariant, instead of existentially
@@ -453,7 +453,7 @@ Section monotone_counter'.
   (* We can now verify the programs. *)
   (* We start off as in the previous example, with some boilerplate code. *)
   Context `{!heapGS Σ, !mcounterG' Σ} (N : namespace).
-  Notation iProp := (iProp Σ).
+  Abbreviation iProp := (iProp Σ).
 
   (* The rest of this section is exactly the same as the preceding one. We use
      the properties of the RA we have proved above. *)

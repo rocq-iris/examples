@@ -52,7 +52,7 @@ Section proof.
      of Iris propositions (written Prop in the lecture notes) depends on this Σ.
      But since Σ is the same throughout the development we shall define
      shorthand notation which hides it. *)
-  Notation iProp := (iProp Σ).
+  Abbreviation iProp := (iProp Σ).
   (* As in the paper proof we will need an invariant to share access to a
      location. This invariant will be allocated in this namespace which is a
      parameter of the whole development. *)

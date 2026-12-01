@@ -35,7 +35,7 @@ Definition FG_counter : expr :=
 Section CG_Counter.
   Context `{heapIG Σ, cfgSG Σ}.
 
-  Notation D := (persistent_predO (val * val) (iPropI Σ)).
+  Abbreviation D := (persistent_predO (val * val) (iPropI Σ)).
   Implicit Types Δ : listO D.
 
   (* Coarse-grained increment *)

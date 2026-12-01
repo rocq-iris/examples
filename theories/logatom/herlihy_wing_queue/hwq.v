@@ -137,7 +137,7 @@ Section herlihy_wing_queue.
 
 Context `{!heapGS Σ, !savedPropG Σ, !hwqG Σ}.
 Context (N : namespace).
-Notation iProp := (iProp Σ).
+Abbreviation iProp := (iProp Σ).
 Implicit Types γe γc γs : gname.
 Implicit Types sz : nat.
 Implicit Types ℓ_ar ℓ_back : loc.

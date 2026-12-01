@@ -10,7 +10,7 @@ Definition stackN : namespace := nroot .@ "stack".
 
 Section Stack_refinement.
   Context `{heapIG Σ, cfgSG Σ}.
-  Notation D := (persistent_predO (val * val) (iPropI Σ)).
+  Abbreviation D := (persistent_predO (val * val) (iPropI Σ)).
   Implicit Types Δ : listO D.
 
   Lemma FG_CG_counter_refinement :

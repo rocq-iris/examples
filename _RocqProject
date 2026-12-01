@@ -6,11 +6,6 @@
 -arg "-w -redundant-canonical-projection"
 # Warning is often incorrect, see https://gitlab.mpi-sws.org/iris/stdpp/-/issues/216
 -arg "-w -notation-incompatible-prefix"
-# Needs Rocq 9.2.
--arg "-w -notation-for-abbreviation"
-# Needs Rocq 9.2 at least for Scheme Rewrite; it is unclear whether the warning
-# is also used for other schemes.
--arg "-w -missing-scheme"
 # Need Rocq 9.3 for the rw tactic.
 -arg "-w -rewrite-rw"
 

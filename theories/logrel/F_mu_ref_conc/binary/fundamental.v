@@ -5,7 +5,7 @@ From iris_examples.logrel.F_mu_ref_conc.binary Require Export logrel rules.
 
 Section bin_log_def.
   Context `{heapIG Σ, cfgSG Σ}.
-  Notation D := (persistent_predO (val * val) (iPropI Σ)).
+  Abbreviation D := (persistent_predO (val * val) (iPropI Σ)).
 
   Local Definition bin_log_related_def (Γ : list type) (e e' : expr) (τ : type) : iProp Σ :=
     tc_opaque (□ ∀ Δ vvs,
@@ -30,7 +30,7 @@ Notation "Γ ⊨ e '≤log≤' e' : τ" :=
 
 Section fundamental.
   Context `{heapIG Σ, cfgSG Σ}.
-  Notation D := (persistent_predO (val * val) (iPropI Σ)).
+  Abbreviation D := (persistent_predO (val * val) (iPropI Σ)).
   Implicit Types e : expr.
   Implicit Types Δ : listO D.
   Local Hint Resolve to_of_val : core.

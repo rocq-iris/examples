@@ -11,7 +11,7 @@ Definition logN : namespace := nroot .@ "logN".
 (** interp : is a unary logical relation. *)
 Section logrel.
   Context `{heapIG Σ}.
-  Notation D := (persistent_predO val (iPropI Σ)).
+  Abbreviation D := (persistent_predO val (iPropI Σ)).
   Implicit Types τi : D.
   Implicit Types Δ : listO D.
   Implicit Types interp : listO D -n> D.

@@ -27,7 +27,7 @@ Section proof.
 Local Set Default Proof Using "Type*".
 Context `{!heapGS Σ, !barrierG Σ, !spawnG Σ, !oneShotG Σ F}.
 Context (N : namespace).
-Local Notation X := (oFunctor_apply F (iPropO Σ)).
+Local Abbreviation X := (oFunctor_apply F (iPropO Σ)).
 
 Definition barrier_res γ (Φ : X → iProp Σ) : iProp Σ :=
   (∃ x, own γ (Shot x) ∗ Φ x)%I.

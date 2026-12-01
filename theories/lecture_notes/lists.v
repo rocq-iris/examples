@@ -41,7 +41,7 @@ Implicit Types l : loc.
      of Iris propositions (written Prop in the lecture notes) depends on this Σ.
      But since Σ is the same throughout the development we shall define
      shorthand notation which hides it. *)
-Notation iProp := (iProp Σ).
+Abbreviation iProp := (iProp Σ).
 
 (* Here is the basic is_list representation predicate:
     is_list hd xs holds if hd points to a linked list consisting of
